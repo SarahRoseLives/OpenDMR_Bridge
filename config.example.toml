@@ -1,0 +1,9 @@
+[network_a]
+address = "dmr-a.example.net:62031"
+password = "pass123"
+talkgroup = 9001
+
+[network_b]
+address = "dmr-b.example.net:62031"
+password = "pass456"
+talkgroup = 9002
